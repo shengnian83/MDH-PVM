@@ -27,7 +27,7 @@ Python 3.10+ · PyTorch 2.5.1 · CUDA GPU
 Follow the [official SAM2 installation guide](https://github.com/facebookresearch/sam2#installation) to set up the environment and download the **SAM2.1 Hiera-L** checkpoint. Then install this project:
 
 ```bash
-git clone https://github.com/shengnian83/-.git MDH-PVM
+git clone https://github.com/shengnian83/MDH-PVM.git MDH-PVM
 cd MDH-PVM
 pip install --no-build-isolation -r requirements.txt
 ```
