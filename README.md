@@ -8,7 +8,7 @@
 
 </div>
 
-![MDH-PVM architecture](docs/architecture.svg)
+![MDH-PVM architecture (Figure 2)](docs/architecture.png)
 
 ## Overview
 
